@@ -1,1 +1,1 @@
-Welcome to the NgocDung wiki!
+![](https://www.upsieutoc.com/image/2bW8Bk)
