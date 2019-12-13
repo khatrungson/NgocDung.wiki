@@ -1,5 +1,5 @@
 Nghệ từ lâu đã được biết đến với tác dụng làm đẹp, chữa bệnh và giải quyết các vấn đề liên quan đến làn da. Cách trị mụn thâm bằng nghệ tươi là phương pháp dân gian nhằm loại bỏ hoàn toàn các vết thâm do mụn để lại. Hãy cùng Ngọc Dung tìm hiểu cách trị mụn thâm này được thực hiện ra sao.
-
+![](https://www.meotrinamtannhang.com/wp-content/uploads/2017/04/cach-tri-tham-mun-o-mat-bang-nghe-1.png)
 ## Tại sao nghệ tươi trị được vết thâm?
 
 Trong nghệ tươi có một hoạt chất chống oxy hóa cực mạnh gọi là Curcumin. Những tác dụng của hoạt chất này tương đối nhiều và đa dạng. Có thể kể đến như kháng viêm, diệt khuẩn, sát trùng và ngăn chặn tình trạng viêm nhiễm trên da. Ngoài ra, nghệ còn có công dụng dưỡng da. Làm da trắng sáng tự nhiên và trị các vết thâm rất tốt. Đó chính là lý do có rất nhiều cách trị mụn thâm bằng nghệ tươi được lưu truyền và sử dụng cho đến bây giờ.
@@ -8,7 +8,7 @@ Trong nghệ tươi có một hoạt chất chống oxy hóa cực mạnh gọi 
 
 Nên dùng nghệ tươi hay bột nghệ?
 Cách trị mụn thâm bằng nghệ tươi hay bột nghệ đều có thể cho bạn hiệu quả tốt. Nếu bạn quá bận rộn không có nhiều thời gian để dùng nghệ tươi, bạn có thể dùng bột nghệ để thay thế. Tuy nhiên nếu bạn có thời gian, hãy chịu khó chế biến nghệ tươi. Do đắp nghệ tươi trực tiếp lên mặt sẽ giúp da hấp thụ được hết các tinh chất tiết ra từ nghệ.
-
+![](https://decumar.vn/wp-content/uploads/2017/06/tri-mun-bang-nghe-tuoi-co-tot-khong001.jpg)
 Một điều lưu ý cho bạn khi mua bột nghệ. Để mua được bột nghệ tinh chất, bạn nên chọn loại bột có màu vàng đậm. Còn bột có màu vàng nhạt là nghệ pha.
 
 Nghệ tươi mua về gọt bỏ vỏ, rửa sạch và áp dụng các cách trị mụn thâm bằng nghệ tươi sau đây. Nếu thực hiện đều đặn sau một thời gian bạn sẽ thấy chuyển biến tốt trên làn da của mình. Ngoài ra bạn cũng có thể tham khảo thêm nhiều công thức trị vết thâm trên mặt tại bài viết trước của Ngọc Dung.
@@ -18,7 +18,7 @@ Nghệ tươi mua về gọt bỏ vỏ, rửa sạch và áp dụng các cách t
 Không nên bôi trực tiếp nghệ tươi lên vết thương còn hở miệng. Việc là sẽ gây lở loét và tổn thương da. Chỉ nên bôi khi vết thương đã bắt đầu kéo da non.
 Không nên dùng nghệ tươi với những người có cơ địa làn da dễ bị dị ứng
 Trước khi dùng nghệ tươi để trị thâm phải vệ sinh da mặt sạch. Bôi một lớp nghệ mỏng đều xung quanh vết thâm mụn để làm đều màu da.
-
+![](https://miro.medium.com/max/2000/1*EiJ3UwT_g0Onjbbzb3dmaA.jpeg)
 ## Cách trị mụn thâm bằng nghệ tươi
 
 ### Nghệ tươi và mật ong
