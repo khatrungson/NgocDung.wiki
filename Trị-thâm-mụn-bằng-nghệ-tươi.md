@@ -1,5 +1,7 @@
 Nghệ từ lâu đã được biết đến với tác dụng làm đẹp, chữa bệnh và giải quyết các vấn đề liên quan đến làn da. Cách trị mụn thâm bằng nghệ tươi là phương pháp dân gian nhằm loại bỏ hoàn toàn các vết thâm do mụn để lại. Hãy cùng Ngọc Dung tìm hiểu cách trị mụn thâm này được thực hiện ra sao.
+
 ![](https://adiva.com.vn/wp-content/uploads/2016/10/tri-tham-mun-bang-nghe-tuoi.jpg)
+
 ## Tại sao nghệ tươi trị được vết thâm?
 
 Trong nghệ tươi có một hoạt chất chống oxy hóa cực mạnh gọi là Curcumin. Những tác dụng của hoạt chất này tương đối nhiều và đa dạng. Có thể kể đến như kháng viêm, diệt khuẩn, sát trùng và ngăn chặn tình trạng viêm nhiễm trên da. Ngoài ra, nghệ còn có công dụng dưỡng da. Làm da trắng sáng tự nhiên và trị các vết thâm rất tốt. Đó chính là lý do có rất nhiều cách trị mụn thâm bằng nghệ tươi được lưu truyền và sử dụng cho đến bây giờ.
